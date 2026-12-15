@@ -1,6 +1,6 @@
-/**LEARNING PLAYWRIGHT USING JS**/
+#/**LEARNING PLAYWRIGHT USING JS**/
 
-/* VIDEO 1*/
+##/* VIDEO 1*/
 
 --INTRODUCTION OF PLAYWRIGHT 
     -by microsoft
@@ -11,8 +11,7 @@
     -various powerful tools for testing
 --ITS DOCUMENTATION
 --FEATURES 
-
-/* VIDEO 2*/
+##/* VIDEO 2*/
  
 --INSTALLATION
     - by node js >>>> make folder , open in vs code , install node ,use documentation to init playwright
@@ -20,7 +19,7 @@
     - by npm js.com >>> use its documentation
 
 
-/* VIDEO 3*/
+##/* VIDEO 3*/
 
 --PLAYWRIGHT ARCHITECTURE 
     - client > connection > websocket = 2 way connections that is handshake  >> others me after a request connection lost as http.
@@ -29,12 +28,12 @@
     - WebSocket is a communication protocol that allows two-way communication between a client (browser) and a server over a single, long-lasting connection.
     -In simple words, WebSocket allows the browser and server to communicate with each other in real time without repeatedly sending HTTP requests
 
-/* VIDEO 4*/
+##/* VIDEO 4*/
 
 -- 1ST TEST SCRIPT
 -- npx playwright test OrangeHRM_Title.spec.js --headed
 
-/* VIDEO 5*/
+##/* VIDEO 5*/
 
 -- various ways to run test script
     --# Run all tests
@@ -61,8 +60,8 @@ npx playwright test landing-page.ts --project=chromium
 
 
 
-/* VIDEO 6*/
-/* VIDEO 7*/
-/* VIDEO 8*/
-/* VIDEO 9*/
-/* VIDEO 10*/
+##/* VIDEO 6*/
+##/* VIDEO 7*/
+##/* VIDEO 8*/
+##/* VIDEO 9*/
+##/* VIDEO 10*/
