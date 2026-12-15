@@ -32,9 +32,32 @@
 /* VIDEO 4*/
 
 -- 1ST TEST SCRIPT
-
+-- npx playwright test OrangeHRM_Title.spec.js --headed
 
 /* VIDEO 5*/
+
+-- various ways to run test script
+    --# Run all tests
+npx playwright test
+
+# Run a single test
+npx playwright test [name of test]
+
+# Run a set of test files
+npx playwright test [Test 1] [Test 2]
+
+# Run files that contain specific words
+npx playwright test [word]
+
+# Run the test with the title
+npx playwright test -g "Test Title"
+
+# Run tests in headed mode
+npx playwright test landing-page.spec.ts --headed
+
+# Run tests on specific project / browser
+npx playwright test landing-page.ts --project=chromium 
+// worker= 3 for parallel execution
 
 
 
