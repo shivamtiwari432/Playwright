@@ -20,7 +20,7 @@
     - by npm js.com >>> use its documentation
 
 
-## VIDEO 3*
+## VIDEO 3
 
 --PLAYWRIGHT ARCHITECTURE 
     - client > connection > websocket = 2 way connections that is handshake  >> others me after a request connection lost as http.
@@ -37,7 +37,8 @@
 ## VIDEO
 
 -- various ways to run test script
-    --# Run all tests
+
+# Run all tests
 npx playwright test
 
 # Run a single test
