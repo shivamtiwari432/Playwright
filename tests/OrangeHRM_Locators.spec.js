@@ -18,6 +18,8 @@ await page.getByAltText('profile picture').click();
 
 await page.getByText("Logout").click();
 
-await page.waitForTimeout(10000);
+await page.waitForTimeout(5000);
+
+ await page.close();
 
 });
