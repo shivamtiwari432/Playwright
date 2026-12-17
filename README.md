@@ -104,11 +104,16 @@ page.getByTestId() | to locate an element based on its data-testid attribute (ot
  
 ## VIDEO 9
 
+  # FILTERING LOCATORS
+    -Filtering locators in Microsoft Playwright refers to the capability of selecting specific elements on a web page based on Filter.
 
+     -Filter by text | Locators can be filtered by text with the locator.filter() method.
 
+     -Filter by not having text | Locators can be filtered by not having text with the locator.filter() method.
 
+     -Filter by child/descendant | Locators support an option to only select elements that have or have not a descendant matching another locator.
 
-
+     -Filter by not having child/descendant | We can also filter by not having a matching element inside.
 
 
 
