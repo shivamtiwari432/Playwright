@@ -125,8 +125,10 @@ page.getByTestId() | to locate an element based on its data-testid attribute (ot
     -To understand how your code is executing. The trace viewer can show you a timeline of all the actions that your code took, as well as the time it took to execute each action. This can help you identify bottlenecks or areas where your code could be optimized.
 
     -To debug problems with your code. If your code is not working as expected, the trace viewer can help you track down the problem. You can see exactly what your code was doing at the time of the error, and you can also see the network requests that were made.
-    
+
     -npx playwright test -g "title" --headed --trace o
+    -also internal file me bhi change explicitly for particular block or file
+
 
 
 
