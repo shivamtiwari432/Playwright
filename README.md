@@ -14,7 +14,7 @@
 
 ## VIDEO 2
  
---INSTALLATION
+  # INSTALLATION
     - by node js >>>> make folder , open in vs code , install node ,use documentation to init playwright
     - by vs code extension
     - by npm js.com >>> use its documentation
@@ -22,10 +22,10 @@
 
 ## VIDEO 3
 
---PLAYWRIGHT ARCHITECTURE 
+  # PLAYWRIGHT ARCHITECTURE 
     - client > connection > websocket = 2 way connections that is handshake  >> others me after a request connection lost as http.
 
---WEBSOCKET
+  # WEBSOCKET
     - WebSocket is a communication protocol that allows two-way communication between a client (browser) and a server over a single, long-lasting connection.
     -In simple words, WebSocket allows the browser and server to communicate with each other in real time without repeatedly sending HTTP requests
 
@@ -63,7 +63,7 @@ npx playwright test landing-page.ts --project=chromium
 
 ## VIDEO 6
 
--- codegen  or codegen --help
+# codegen  or codegen --help
    
      -used to auto record and autogenerate test script 
      -npx playwright codegen https://opensource-demo.orangehrmlive.com 
@@ -71,19 +71,41 @@ npx playwright test landing-page.ts --project=chromium
      -npx playwright codegen -o .\tests\PlayWrightCODEGEN.spec.js
      -npx playwright codegen --help 
 
-
-
-
-
-
-
-
-
-
-
-
+--Playwright Codegen is a tool that automatically generates Playwright automation code based on your actions in a browser.
+--You don't need to write every line of code manually. Simply perform actions in the browser, and Playwright generates the code for you.
 
 ## VIDEO 7
+
+ # LOCATORS 
+  Playwright Locators
+    - Locators are the central piece of Playwright's auto-waiting and retry-ability. In a nutshell, locators represent a way to find element(s) on the page at any moment
+
+
+ # WAYS TO FIND LOCATORS 
+
+page.getByRole() | to locate by explicit and implicit accessibility attributes.
+page.getByText() | to locate by text content.
+page.getByLabel() | to locate a form control by associated label's text.
+page.getByPlaceholder() | to locate an input by placeholder.
+page.getByAltText() | to locate an element, usually image, by its text alternative.
+page.getByTitle() | to locate an element by its title attribute.
+page.getByTestId() | to locate an element based on its data-testid attribute (other attributes can be configured).
+
 ## VIDEO 8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 ## VIDEO 9
 ## VIDEO 10
