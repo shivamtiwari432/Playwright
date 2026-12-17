@@ -61,8 +61,28 @@ npx playwright test landing-page.ts --project=chromium
 // worker= 3 for parallel execution
 
 
-
 ## VIDEO 6
+
+-- codegen  or codegen --help
+   
+     -used to auto record and autogenerate test script 
+     -npx playwright codegen https://opensource-demo.orangehrmlive.com 
+     -npx playwright test -g "OrangeHRM CODEGE" --headed
+     -npx playwright codegen -o .\tests\PlayWrightCODEGEN.spec.js
+     -npx playwright codegen --help 
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## VIDEO 7
 ## VIDEO 8
 ## VIDEO 9
