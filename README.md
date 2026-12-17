@@ -115,24 +115,24 @@ page.getByTestId() | to locate an element based on its data-testid attribute (ot
 
      -Filter by not having child/descendant | We can also filter by not having a matching element inside.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## VIDEO 10
+
+  # TRACE VIEWER
+    -Playwright Trace Viewer is a GUI tool that helps you explore recorded Playwright traces after the script has ran.
+    -A Playwright trace is a file that records all of the actions that your code takes when it interacts with a web page. This includes things like opening a page, clicking on elements, filling out forms, and making network requests.
+
+--Why Playwright Trace Viewer
+    -To understand how your code is executing. The trace viewer can show you a timeline of all the actions that your code took, as well as the time it took to execute each action. This can help you identify bottlenecks or areas where your code could be optimized.
+
+    -To debug problems with your code. If your code is not working as expected, the trace viewer can help you track down the problem. You can see exactly what your code was doing at the time of the error, and you can also see the network requests that were made.
+    
+    -npx playwright test -g "title" --headed --trace o
+
+
+
+
+
+
 ## VIDEO 11
 ## VIDEO 12
 ## VIDEO 13
