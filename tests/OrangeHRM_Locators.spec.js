@@ -20,6 +20,6 @@ await page.getByText("Logout").click();
 
 await page.waitForTimeout(5000);
 
- await page.close();
+await page.close();
 
 });

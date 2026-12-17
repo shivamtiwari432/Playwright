@@ -93,19 +93,53 @@ page.getByTestId() | to locate an element based on its data-testid attribute (ot
 
 ## VIDEO 8
 
+ # CSS & XPATH 
 
+--page.locator() | to locate by CSS & Xpath
 
+    -Playwright supports CSS and XPath selectors, and auto-detects them if you omit css= or xpath= prefix
 
-
-
-
-
-
-
-
-
-
-
+    -page.locator('xpath=//input[@placeholder="Username "]')
+    -page locator('//input[@placeholder="Username"]')
  
 ## VIDEO 9
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## VIDEO 10
+## VIDEO 11
+## VIDEO 12
+## VIDEO 13
+## VIDEO 14
+## VIDEO 15
+## VIDEO 16
+## VIDEO 17
+## VIDEO 18
+## VIDEO 19
+## VIDEO 20
+## VIDEO 21
+## VIDEO 22
+## VIDEO 23
+## VIDEO 24
+## VIDEO 25
