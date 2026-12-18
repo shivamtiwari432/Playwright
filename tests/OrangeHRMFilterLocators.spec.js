@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 
 test('Filter Locators ', async ({ page }) => {
 
-await page.goto('https://opensource-demo.orangehrmlive.com/');
+await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
 
 await page.getByPlaceholder("Username").fill("Admin");
 
@@ -14,12 +14,12 @@ await page.getByRole('button', {name:'Login'}).click();
 
 // Filter by text
 
-await page.getByRole('listitem').filter({hasText: 'Leave'}).click();
+// await page.getByRole('listitem').filter({hasText: 'Leave'}).click();
 
-await page.waitForTimeout(2000);
+// await page.waitForTimeout(2000);
 
 // Filter by child/descendent
- 
+
 await page
 .getByRole('listitem')
 

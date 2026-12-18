@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
-test('test', async ({ page }) => {
-  await page.goto('https://www.google.com/?zx=1797497654514');
+test('testcodegen', async ({ page }) => {
+  await page.goto('https://www.google.com/');
   await page.getByRole('combobox', { name: 'Search' }).click();
   await page.getByRole('combobox', { name: 'Search' }).fill('playwright');
   await page.getByRole('link', { name: 'Playwright: Fast and reliable' }).click();

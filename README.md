@@ -129,13 +129,36 @@ page.getByTestId() | to locate an element based on its data-testid attribute (ot
     -npx playwright test -g "title" --headed --trace o
     -also internal file me bhi change explicitly for particular block or file
 
-
-
-
-
-
-
 ## VIDEO 11
+  -UI Mode let's you explore, run and debug tests with a time travel experience complete with watch mode.
+
+  -Filtering tests
+  -Running your tests
+  -Viewing test traces
+  -Actions and metadata
+  -Source, console, log and network
+  -Attachments
+  -Pop out and inspect the DOM
+  -Timeline view
+  -Pick locator
+  -Watch mode
+
+  -npx playwright test --ui
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## VIDEO 12
 ## VIDEO 13
 ## VIDEO 14
