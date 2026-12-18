@@ -23,7 +23,7 @@
 ## VIDEO 3
 
   # PLAYWRIGHT ARCHITECTURE 
-    - client > connection > websocket = 2 way connections that is handshake  >> others me after a request connection lost as http.
+    - client > connection > websocket = 2 way connections that is handshake with server >> others me after a request connection lost as http.
 
   # WEBSOCKET
     - WebSocket is a communication protocol that allows two-way communication between a client (browser) and a server over a single, long-lasting connection.
